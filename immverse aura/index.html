@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Immverse AuRa — 3D AR Food Experiences</title>
+  <meta name="description" content="Transform how your guests discover, experience, and order — before the first bite. Zero-App AR for premium restaurants."/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="home.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">✦</div>
+      Immverse <span>AuRa</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary nav-cta">Get Started</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html" class="active">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="about.html">About</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero" id="hero">
+  <!-- Background Orbs -->
+  <div class="orb orb-purple hero-orb-1"></div>
+  <div class="orb orb-violet hero-orb-2"></div>
+  <div class="orb orb-gold hero-orb-3"></div>
+
+  <!-- Animated grid -->
+  <div class="hero-grid-bg"></div>
+
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="badge badge-neon hero-badge">
+          <span class="badge-dot"></span> Zero-App AR • Works in Mobile Browser
+        </div>
+        <h1 class="hero-headline">
+          Transform how your guests
+          <span class="gradient-text"> discover, experience,</span>
+          and order — before the first bite
+        </h1>
+        <p class="hero-sub">
+          Immverse AuRa brings your menu to life with stunning 3D AR food scanning. No app downloads. No friction. Just pure wow — right on your guests' phones.
+        </p>
+        <div class="hero-features">
+          <div class="hero-feat"><span class="feat-dot"></span> Go Live in 7 Days</div>
+          <div class="hero-feat"><span class="feat-dot"></span> No App Required</div>
+          <div class="hero-feat"><span class="feat-dot"></span> Built for Revenue, Not Just Looks</div>
+        </div>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-primary">
+            <span>🚀</span> Claim Free Launch Offer
+          </a>
+          <a href="menu.html" class="btn btn-outline">
+            <span>✦</span> See Live Demo
+          </a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="proof-avatars">
+            <div class="avatar" style="background:linear-gradient(135deg,#6A00B8,#BF5FFF)">R</div>
+            <div class="avatar" style="background:linear-gradient(135deg,#FFB347,#FF6B35)">M</div>
+            <div class="avatar" style="background:linear-gradient(135deg,#BF5FFF,#7B2FBE)">S</div>
+          </div>
+          <span>Join <strong>50+</strong> premium restaurants already transforming their guest experience</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="ar-frame-wrapper">
+          <div class="ar-frame">
+            <!-- AR Corners -->
+            <div class="ar-corner ar-corner-tl"></div>
+            <div class="ar-corner ar-corner-tr"></div>
+            <div class="ar-corner ar-corner-bl"></div>
+            <div class="ar-corner ar-corner-br"></div>
+            <!-- Scan line -->
+            <div class="ar-scanline"></div>
+            <!-- Main dish image -->
+            <div class="ar-dish-container">
+              <div class="dish-glow"></div>
+              <div class="ar-dish">🍔</div>
+            </div>
+            <!-- AR UI Elements -->
+            <div class="ar-ui-tag ar-ui-top">
+              <span class="ar-pulse"></span> AR LIVE
+            </div>
+            <div class="ar-ui-tag ar-ui-bottom">
+              <span>📍 Scan to View in 3D</span>
+            </div>
+            <div class="ar-metric ar-metric-left">
+              <div class="metric-val">₹1,200</div>
+              <div class="metric-lbl">Premium Burger</div>
+            </div>
+            <div class="ar-metric ar-metric-right">
+              <div class="metric-val">4.9 ★</div>
+              <div class="metric-lbl">Chef's Choice</div>
+            </div>
+          </div>
+          <!-- Phone frame -->
+          <div class="phone-shadow"></div>
+        </div>
+        <!-- Floating particles -->
+        <div class="particle p1">✦</div>
+        <div class="particle p2">◈</div>
+        <div class="particle p3">⬡</div>
+        <div class="particle p4">✦</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-hint">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar section-sm">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat-item animate-on-scroll">
+        <div class="stat-num" data-target="300">0</div>
+        <div class="stat-pct">%</div>
+        <p>Avg. Menu Engagement Boost</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item animate-on-scroll" style="transition-delay:0.1s">
+        <div class="stat-num" data-target="7">0</div>
+        <div class="stat-pct">Days</div>
+        <p>From Scan to Go Live</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item animate-on-scroll" style="transition-delay:0.2s">
+        <div class="stat-num" data-target="0">0</div>
+        <div class="stat-pct">Apps</div>
+        <p>Required to Experience AR</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item animate-on-scroll" style="transition-delay:0.3s">
+        <div class="stat-num" data-target="8">0</div>
+        <div class="stat-pct">Free</div>
+        <p>Items in Launch Offer</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAIN POINTS SECTION -->
+<section class="section" id="pain">
+  <div class="orb orb-purple" style="width:400px;height:400px;top:0;left:-100px;opacity:0.4"></div>
+  <div class="container">
+    <div class="text-center mb-60 animate-on-scroll">
+      <div class="section-label">The Problem</div>
+      <h2>Your menu is <span class="gradient-text">invisible</span> to your guests</h2>
+      <p class="section-desc">Most restaurants lose revenue silently — guests order the "safe bet," skip premium dishes, and stare at their phones while waiting. Here's why.</p>
+    </div>
+    <div class="grid-3 pain-cards">
+      <div class="card pain-card animate-on-scroll">
+        <div class="pain-icon">😶</div>
+        <div class="pain-number">01</div>
+        <h3>Safe-Bet Syndrome</h3>
+        <p>Guests always order the same 2–3 familiar items because they can't visualise what other dishes actually look like. Premium items sit ignored.</p>
+        <div class="pain-stat">
+          <span class="pain-stat-val">67%</span> of guests admit ordering the same dish every visit
+        </div>
+      </div>
+      <div class="card pain-card animate-on-scroll" style="transition-delay:0.15s">
+        <div class="pain-icon">📋</div>
+        <div class="pain-number">02</div>
+        <h3>Static Menu Barrier</h3>
+        <p>A flat 2D menu with text descriptions fails to communicate taste, texture, and presentation. Words can't do justice to your chef's artistry.</p>
+        <div class="pain-stat">
+          <span class="pain-stat-val">3x</span> more likely to order after seeing a 3D preview
+        </div>
+      </div>
+      <div class="card pain-card animate-on-scroll" style="transition-delay:0.3s">
+        <div class="pain-icon">⏳</div>
+        <div class="pain-number">03</div>
+        <h3>Waiting Room Dead-Zone</h3>
+        <p>The 15–20 minute wait between ordering and delivery is a wasted opportunity. Guests are bored, disengaged, and likely to leave negative reviews.</p>
+        <div class="pain-stat">
+          <span class="pain-stat-val">40%</span> of negative reviews mention wait-time frustration
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE SOLUTION / PROCESS -->
+<section class="section solution-section" id="solution">
+  <div class="orb orb-gold" style="width:350px;height:350px;bottom:0;right:-80px;opacity:0.3"></div>
+  <div class="container">
+    <div class="text-center mb-60 animate-on-scroll">
+      <div class="section-label">The Solution</div>
+      <h2>Simple process. <span class="gradient-text">Extraordinary</span> results.</h2>
+      <p class="section-desc">We handle everything — from scanning your dishes to deploying AR touchpoints across your restaurant in under a week.</p>
+    </div>
+    <div class="process-flow">
+      <div class="process-step animate-on-scroll">
+        <div class="process-num">01</div>
+        <div class="process-icon-wrap">
+          <div class="process-icon">📸</div>
+        </div>
+        <h3>We Scan</h3>
+        <p>Our team visits your restaurant and professionally scans your hero dishes using photogrammetry technology — no setup needed from you.</p>
+      </div>
+      <div class="process-arrow animate-on-scroll" style="transition-delay:0.1s">
+        <div class="arrow-line"></div>
+        <div class="arrow-head">▶</div>
+      </div>
+      <div class="process-step animate-on-scroll" style="transition-delay:0.2s">
+        <div class="process-num">02</div>
+        <div class="process-icon-wrap">
+          <div class="process-icon">⚙️</div>
+        </div>
+        <h3>We Deliver</h3>
+        <p>Within 7 days, you receive AR-ready QR codes, menu integrations, and touchpoint assets — coasters, banners, packaging stickers, and more.</p>
+      </div>
+      <div class="process-arrow animate-on-scroll" style="transition-delay:0.3s">
+        <div class="arrow-line"></div>
+        <div class="arrow-head">▶</div>
+      </div>
+      <div class="process-step animate-on-scroll" style="transition-delay:0.4s">
+        <div class="process-num">03</div>
+        <div class="process-icon-wrap">
+          <div class="process-icon">💰</div>
+        </div>
+        <h3>You Earn</h3>
+        <p>Watch table upsells increase, average order value climb, and guests share the AR experience on social media — free marketing, every night.</p>
+      </div>
+    </div>
+    <div class="solution-note animate-on-scroll">
+      <span class="badge badge-green">✓ Zero App Required</span>
+      <p>Guests simply point their phone camera at a QR code — the AR experience launches instantly in the mobile browser. No downloads. No friction. Just magic.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5 TOUCHPOINTS -->
+<section class="section" id="touchpoints">
+  <div class="orb orb-violet" style="width:500px;height:500px;top:50%;left:50%;transform:translate(-50%,-50%);opacity:0.15"></div>
+  <div class="container">
+    <div class="text-center mb-60 animate-on-scroll">
+      <div class="section-label">AR Touchpoints</div>
+      <h2>Five ways to <span class="gradient-text">wow</span> your guests</h2>
+      <p class="section-desc">Every interaction with your brand becomes an immersive AR moment — from the moment they sit down to after they leave.</p>
+    </div>
+    <div class="touchpoints-grid">
+      <div class="touchpoint-card card animate-on-scroll">
+        <div class="tp-number">01</div>
+        <div class="tp-icon">📖</div>
+        <h3>Table-Top Menu</h3>
+        <p>QR codes embedded in your physical or digital menu. Guests scan any dish to see a photorealistic 3D model float above the table.</p>
+        <div class="tp-badge badge badge-neon">Most Popular</div>
+      </div>
+      <div class="touchpoint-card card animate-on-scroll" style="transition-delay:0.1s">
+        <div class="tp-number">02</div>
+        <div class="tp-icon">📱</div>
+        <h3>Instagram Reels</h3>
+        <p>AR-powered Reels and Stories for your social media. Shareable content that puts your food in your audience's real-world space.</p>
+        <div class="tp-badge badge badge-gold">Viral Ready</div>
+      </div>
+      <div class="touchpoint-card card animate-on-scroll" style="transition-delay:0.2s">
+        <div class="tp-number">03</div>
+        <div class="tp-icon">🪙</div>
+        <h3>Coaster Scans</h3>
+        <p>Luxury branded coasters with embedded QR codes. Guests scan while waiting for cocktails and explore your full AR menu.</p>
+      </div>
+      <div class="touchpoint-card card animate-on-scroll" style="transition-delay:0.3s">
+        <div class="tp-number">04</div>
+        <div class="tp-icon">🖼️</div>
+        <h3>Waiting Area Banners</h3>
+        <p>Large-format banners at your entrance or bar area featuring scannable QR codes — turning idle time into discovery time.</p>
+      </div>
+      <div class="touchpoint-card card animate-on-scroll" style="transition-delay:0.4s">
+        <div class="tp-number">05</div>
+        <div class="tp-icon">📦</div>
+        <h3>Takeaway Boxes</h3>
+        <p>AR-enabled packaging that lets delivery customers explore your full menu via QR on the box — driving repeat orders and upsells.</p>
+        <div class="tp-badge badge badge-neon">New</div>
+      </div>
+      <div class="touchpoint-cta card animate-on-scroll" style="transition-delay:0.5s">
+        <div class="tp-icon" style="font-size:2.5rem">✨</div>
+        <h3>Ready to deploy all 5?</h3>
+        <p>Our launch package covers all touchpoints in a single flat fee.</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:20px">Get the Full Package</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING TABLE -->
+<section class="section pricing-section" id="pricing">
+  <div class="orb orb-purple" style="width:450px;height:450px;bottom:-100px;right:-100px;opacity:0.4"></div>
+  <div class="container">
+    <div class="text-center mb-60 animate-on-scroll">
+      <div class="section-label">Pricing</div>
+      <h2>Built for <span class="gradient-text">Revenue</span>, Not Just Looks</h2>
+      <p class="section-desc">Transparent pricing designed to give you the best ROI. No platform fees, no surprises.</p>
+    </div>
+    <div class="pricing-grid grid-2">
+      <!-- Standard Pricing -->
+      <div class="pricing-card card animate-on-scroll">
+        <div class="pricing-badge">Standard</div>
+        <div class="pricing-price">
+          <span class="price-currency">₹</span>
+          <span class="price-val">1,200</span>
+          <span class="price-unit">/item</span>
+        </div>
+        <p class="pricing-desc">Per-item scanning and AR deployment. Ideal for established restaurants looking to upgrade their menu experience.</p>
+        <ul class="pricing-features">
+          <li class="feat-item"><span class="feat-check">✓</span> Full 3D photogrammetry scan</li>
+          <li class="feat-item"><span class="feat-check">✓</span> AR-ready QR code delivery</li>
+          <li class="feat-item"><span class="feat-check">✓</span> Mobile browser compatible</li>
+          <li class="feat-item"><span class="feat-check">✓</span> 1-year hosting included</li>
+          <li class="feat-item"><span class="feat-check">✓</span> Menu integration support</li>
+          <li class="feat-item feat-na"><span class="feat-cross">✕</span> Platform fees apply</li>
+          <li class="feat-item feat-na"><span class="feat-cross">✕</span> Social media assets not included</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" style="width:100%; justify-content:center; margin-top:24px">Learn More</a>
+      </div>
+
+      <!-- Launch Offer -->
+      <div class="pricing-card pricing-featured card animate-on-scroll" style="transition-delay:0.2s">
+        <div class="pricing-glow-ring"></div>
+        <div class="pricing-badge badge-gold-pill">🔥 Launch Offer</div>
+        <div class="pricing-price">
+          <span class="price-currency">₹</span>
+          <span class="price-val" style="-webkit-text-fill-color:transparent;background:linear-gradient(135deg,#FFB347,#FFD080);-webkit-background-clip:text;background-clip:text;">0</span>
+          <span class="price-unit">8 items free</span>
+        </div>
+        <p class="pricing-desc">Exclusive for our first launch partners. Get 8 dishes scanned and AR-deployed completely free — we grow together.</p>
+        <ul class="pricing-features">
+          <li class="feat-item"><span class="feat-check gold-check">✓</span> 8 dishes scanned — FREE</li>
+          <li class="feat-item"><span class="feat-check gold-check">✓</span> Zero platform fees</li>
+          <li class="feat-item"><span class="feat-check gold-check">✓</span> All 5 AR touchpoints included</li>
+          <li class="feat-item"><span class="feat-check gold-check">✓</span> Instagram Reels content</li>
+          <li class="feat-item"><span class="feat-check gold-check">✓</span> Priority go-live in 7 days</li>
+          <li class="feat-item"><span class="feat-check gold-check">✓</span> Dedicated onboarding support</li>
+          <li class="feat-item"><span class="feat-check gold-check">✓</span> Co-branding & PR opportunity</li>
+        </ul>
+        <a href="contact.html" class="btn btn-gold" style="width:100%;justify-content:center;margin-top:24px">
+          Claim My Free Slots →
+        </a>
+        <p class="pricing-urgency">⚡ Only <strong>7 slots</strong> remaining for this offer</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="section cta-section">
+  <div class="container">
+    <div class="cta-box glass animate-on-scroll">
+      <div class="cta-inner">
+        <div class="badge badge-neon" style="margin-bottom:24px">Limited Time</div>
+        <h2>Ready to turn your menu into a <span class="gradient-text">revenue machine?</span></h2>
+        <p>Speak directly with our founders — Manas Khare or Sudha Bharati — and get your restaurant onboarded within the week.</p>
+        <div class="cta-contacts">
+          <a href="https://wa.me/919999999999" target="_blank" class="cta-contact">
+            <div class="whatsapp-mini">💬</div>
+            <div>
+              <strong>Manas Khare</strong>
+              <span>Co-Founder • Tech & Product</span>
+            </div>
+          </a>
+          <a href="https://wa.me/918888888888" target="_blank" class="cta-contact">
+            <div class="whatsapp-mini">💬</div>
+            <div>
+              <strong>Sudha Bharati</strong>
+              <span>Co-Founder • Business & Ops</span>
+            </div>
+          </a>
+        </div>
+        <a href="contact.html" class="btn btn-gold" style="margin-top:32px">
+          <span>📱</span> WhatsApp Us Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem;margin-bottom:16px">
+          <div class="nav-logo-icon">✦</div>
+          Immverse <span style="color:var(--neon)">AuRa</span>
+        </div>
+        <p>Transforming how restaurant guests discover and experience food through Zero-App Augmented Reality.</p>
+        <div class="footer-socials" style="margin-top:20px">
+          <a href="#" class="social-icon">📸</a>
+          <a href="#" class="social-icon">🐦</a>
+          <a href="#" class="social-icon">💼</a>
+          <a href="#" class="social-icon">📺</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">AR Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">3D Food Scanning</a></li>
+          <li><a href="#">AR Menu Deploy</a></li>
+          <li><a href="#">Social AR Content</a></li>
+          <li><a href="#">Touchpoint Design</a></li>
+          <li><a href="#">Launch Package</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@immverse.in">hello@immverse.in</a></li>
+          <li><a href="tel:+919999999999">+91 99999 99999</a></li>
+          <li><a href="#">Delhi NCR, India</a></li>
+          <li><a href="#">Mon–Sat, 10am–7pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Immverse AuRa. All rights reserved.</span>
+      <span>Built with ✦ for the future of dining</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<div class="whatsapp-float">
+  <span class="whatsapp-label">Chat with us!</span>
+  <a href="https://wa.me/919999999999" target="_blank" class="whatsapp-btn">💬</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

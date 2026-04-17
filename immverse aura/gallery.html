@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery — Immverse AuRa</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">✦</div>
+      Immverse <span>AuRa</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary nav-cta">Get Started</a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a><a href="menu.html">Menu</a>
+  <a href="about.html">About</a><a href="gallery.html" class="active">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="orb orb-purple" style="width:500px;height:500px;top:-200px;left:50%;transform:translateX(-50%);opacity:0.5"></div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="badge badge-neon" style="margin-bottom:20px">Visual Showcase</div>
+    <h1>The <span class="gradient-text">AR Experience</span> Gallery</h1>
+    <p style="max-width:550px;margin:16px auto 0;font-size:1.05rem">See how Immverse AuRa transforms dining across different restaurant touchpoints — from tabletop to takeaway box.</p>
+  </div>
+</header>
+
+<!-- GALLERY FILTERS -->
+<div class="menu-filter-bar">
+  <div class="container">
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="ar">AR Experiences</button>
+      <button class="filter-tab" data-filter="restaurant">Restaurants</button>
+      <button class="filter-tab" data-filter="social">Social Content</button>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY GRID -->
+<section class="section">
+  <div class="container">
+    <div class="gallery-grid" id="galleryGrid">
+
+      <!-- Featured AR card -->
+      <div class="gallery-item gallery-item-wide animate-on-scroll" data-category="ar">
+        <div class="gallery-card glass">
+          <div class="gallery-visual gallery-visual-featured">
+            <div class="gallery-emoji-main">🍔</div>
+            <div class="gallery-ar-ui">
+              <div class="ar-corner ar-corner-tl"></div>
+              <div class="ar-corner ar-corner-tr"></div>
+              <div class="ar-corner ar-corner-bl"></div>
+              <div class="ar-corner ar-corner-br"></div>
+              <div class="ar-scanline"></div>
+              <div class="gallery-ar-badge">📱 LIVE AR</div>
+            </div>
+            <div class="gallery-bg-glow glow-neon"></div>
+          </div>
+          <div class="gallery-caption">
+            <h3>Signature Burger — AR Hero Dish</h3>
+            <p>Our most scanned dish. Guests see a photorealistic 3D burger floating above the table before ordering.</p>
+            <div class="gallery-tags">
+              <span class="badge badge-neon">AR Experience</span>
+              <span class="badge badge-gold">Most Scanned</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item animate-on-scroll" data-category="ar" style="transition-delay:0.1s">
+        <div class="gallery-card glass">
+          <div class="gallery-visual">
+            <div class="gallery-emoji">🍹</div>
+            <div class="gallery-bg-glow glow-violet"></div>
+            <div class="gallery-ar-badge">📱 AR</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>Violet Neon Martini</h3>
+            <p>Cocktail AR — see the drink glow in 3D before you order it.</p>
+            <span class="badge badge-neon">AR Drinks</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item animate-on-scroll" data-category="restaurant" style="transition-delay:0.2s">
+        <div class="gallery-card glass">
+          <div class="gallery-visual" style="background:linear-gradient(135deg,rgba(75,0,130,0.4),rgba(0,0,0,0.6))">
+            <div class="gallery-emoji">🪙</div>
+            <div class="gallery-bg-glow glow-gold"></div>
+            <div class="gallery-coaster-label">COASTER SCAN</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>AR Coaster Experience</h3>
+            <p>Luxury leather coasters with embedded QR — scan while waiting for drinks.</p>
+            <span class="badge badge-gold">Touchpoint</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item animate-on-scroll" data-category="social" style="transition-delay:0.15s">
+        <div class="gallery-card glass">
+          <div class="gallery-visual gallery-reel-style">
+            <div class="reel-phone">
+              <div class="reel-screen">
+                <div class="gallery-emoji" style="font-size:3rem">🍕</div>
+                <div class="reel-ar-overlay">
+                  <div class="reel-ar-text">TAP TO VIEW AR</div>
+                </div>
+              </div>
+              <div class="reel-controls">
+                <span>❤️ 4.2k</span>
+                <span>💬 318</span>
+                <span>📤</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h3>Instagram Reels AR Filter</h3>
+            <p>Shareable AR Reels that put your food in your audience's real-world space.</p>
+            <span class="badge badge-neon">Social</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item animate-on-scroll" data-category="restaurant" style="transition-delay:0.3s">
+        <div class="gallery-card glass">
+          <div class="gallery-visual" style="background:linear-gradient(135deg,rgba(25,0,60,0.8),rgba(0,0,0,0.7))">
+            <div class="gallery-emoji">🖼️</div>
+            <div class="gallery-bg-glow glow-violet"></div>
+            <div class="banner-label">WAITING AREA BANNER</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>Waiting Area AR Banner</h3>
+            <p>Large format banners turn idle wait-time into discovery and anticipation.</p>
+            <span class="badge badge-neon">Touchpoint</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item animate-on-scroll" data-category="ar" style="transition-delay:0.25s">
+        <div class="gallery-card glass">
+          <div class="gallery-visual">
+            <div class="gallery-emoji">🥩</div>
+            <div class="gallery-bg-glow glow-warm"></div>
+            <div class="gallery-ar-badge">📱 AR</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>Sous Vide Ribeye — 3D View</h3>
+            <p>Guests see the perfect crust, marbling, and plating before they commit to ₹2,400.</p>
+            <span class="badge badge-gold">Premium Dish</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item animate-on-scroll" data-category="social" style="transition-delay:0.35s">
+        <div class="gallery-card glass">
+          <div class="gallery-visual" style="background:linear-gradient(135deg,rgba(50,0,100,0.6),rgba(0,0,0,0.7))">
+            <div class="gallery-emoji">📦</div>
+            <div class="gallery-bg-glow glow-neon"></div>
+            <div class="box-label">TAKEAWAY BOX QR</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>AR Takeaway Packaging</h3>
+            <p>QR-enabled boxes that let delivery customers explore the full menu and reorder.</p>
+            <span class="badge badge-neon">Packaging</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item animate-on-scroll" data-category="ar" style="transition-delay:0.4s">
+        <div class="gallery-card glass">
+          <div class="gallery-visual">
+            <div class="gallery-emoji">🍰</div>
+            <div class="gallery-bg-glow glow-pink"></div>
+            <div class="gallery-ar-badge">📱 AR</div>
+          </div>
+          <div class="gallery-caption">
+            <h3>Raspberry Pavlova — 3D Dessert</h3>
+            <p>Stunning dessert presentations drive impulse orders at end of meal.</p>
+            <span class="badge badge-neon">Desserts</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON SECTION -->
+<section class="section" style="background:rgba(75,0,130,0.05);border-top:1px solid var(--glass-border)">
+  <div class="container">
+    <div class="text-center mb-60 animate-on-scroll">
+      <div class="section-label">Before & After</div>
+      <h2>The <span class="gradient-text">gap</span> we bridge</h2>
+      <p class="section-desc">See the difference between a static 2D menu description and our immersive AR experience.</p>
+    </div>
+    <div class="comparison-grid grid-2 animate-on-scroll">
+      <div class="comparison-card comparison-before card">
+        <div class="comparison-label before-label">📋 BEFORE — Static Menu</div>
+        <div class="comparison-visual before-visual">
+          <div class="static-menu">
+            <div class="static-line wide"></div>
+            <div class="static-line medium"></div>
+            <div class="static-line short"></div>
+            <div class="static-price">₹ 1,200</div>
+          </div>
+        </div>
+        <h3 style="margin-top:20px;color:var(--text-muted)">Truffle Wagyu Burger</h3>
+        <p style="font-size:0.9rem">House-ground wagyu beef patty, black truffle aioli, aged cheddar...</p>
+        <div class="comparison-result negative">
+          <span>😶</span> Guests skip it — can't visualise it
+        </div>
+      </div>
+      <div class="comparison-card comparison-after card" style="border-color:rgba(191,95,255,0.5)">
+        <div class="comparison-label after-label">✦ AFTER — Immverse AuRa</div>
+        <div class="comparison-visual after-visual">
+          <div class="ar-mini-frame">
+            <div class="ar-corner ar-corner-tl"></div>
+            <div class="ar-corner ar-corner-tr"></div>
+            <div class="ar-corner ar-corner-bl"></div>
+            <div class="ar-corner ar-corner-br"></div>
+            <div class="compare-dish">🍔</div>
+            <div class="ar-scanline"></div>
+          </div>
+        </div>
+        <h3 style="margin-top:20px">Truffle Wagyu Burger</h3>
+        <p style="font-size:0.9rem">Floating photorealistic 3D dish — guests rotate, zoom, and fall in love.</p>
+        <div class="comparison-result positive">
+          <span>🔥</span> 3x more likely to order after AR preview
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem;margin-bottom:16px">
+          <div class="nav-logo-icon">✦</div>
+          Immverse <span style="color:var(--neon)">AuRa</span>
+        </div>
+        <p>Transforming how restaurant guests discover and experience food through Zero-App AR.</p>
+      </div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="menu.html">AR Menu</a></li>
+        <li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Services</h4><ul>
+        <li><a href="#">3D Food Scanning</a></li><li><a href="#">AR Deployment</a></li>
+        <li><a href="#">Social Content</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul>
+        <li><a href="mailto:hello@immverse.in">hello@immverse.in</a></li>
+        <li><a href="tel:+919999999999">+91 99999 99999</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Immverse AuRa. All rights reserved.</span>
+      <span>Built with ✦ for the future of dining</span>
+    </div>
+  </div>
+</footer>
+
+<div class="whatsapp-float">
+  <span class="whatsapp-label">Chat with us!</span>
+  <a href="https://wa.me/919999999999" target="_blank" class="whatsapp-btn">💬</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

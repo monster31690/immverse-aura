@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AR Menu — Immverse AuRa</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">✦</div>
+      Immverse <span>AuRa</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary nav-cta">Get Started</a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="menu.html" class="active">Menu</a>
+  <a href="about.html">About</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="orb orb-purple" style="width:400px;height:400px;top:-100px;left:-100px;opacity:0.5"></div>
+  <div class="orb orb-gold" style="width:300px;height:300px;bottom:-100px;right:-50px;opacity:0.3"></div>
+  <div class="container" style="position:relative;z-index:1">
+    <div class="badge badge-neon" style="margin-bottom:20px">AR Experience</div>
+    <h1>Explore Our <span class="gradient-text">AR Menu</span></h1>
+    <p style="max-width:550px;margin:16px auto 0;font-size:1.05rem">Scan any dish QR to see it float in 3D right before your eyes. No app needed — just point your camera.</p>
+  </div>
+</header>
+
+<!-- FILTER BAR -->
+<div class="menu-filter-bar">
+  <div class="container">
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All Dishes</button>
+      <button class="filter-tab" data-filter="starters">Starters</button>
+      <button class="filter-tab" data-filter="mains">Main Course</button>
+      <button class="filter-tab" data-filter="desserts">Desserts</button>
+      <button class="filter-tab" data-filter="drinks">Drinks</button>
+    </div>
+    <div class="menu-search-wrap">
+      <span class="search-icon">🔍</span>
+      <input class="menu-search" type="text" id="menuSearch" placeholder="Search dishes...">
+    </div>
+  </div>
+</div>
+
+<!-- MENU ITEMS GRID -->
+<section class="section" id="menuItems">
+  <div class="container">
+    <div class="menu-grid" id="menuGrid">
+
+      <!-- STARTERS -->
+      <div class="menu-card animate-on-scroll" data-category="starters">
+        <div class="menu-badge badge badge-neon">Starter</div>
+        <div class="menu-dish-visual">
+          <div class="dish-emoji">🥗</div>
+          <div class="menu-ar-overlay">
+            <div class="ar-scan-btn">📱 View in AR</div>
+          </div>
+          <div class="dish-bg-glow" style="background:rgba(191,95,255,0.2)"></div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-header-row">
+            <h3>Garden AR Salad</h3>
+            <div class="menu-rating">4.8 ★</div>
+          </div>
+          <p class="menu-desc">Fresh greens with citrus dressing, cherry tomatoes, and candied walnuts. Light yet satisfying.</p>
+          <div class="menu-footer">
+            <div class="menu-price">₹ 480</div>
+            <div class="menu-tags">
+              <span class="menu-tag">🌱 Vegan</span>
+              <span class="menu-tag">⚡ Quick</span>
+            </div>
+          </div>
+          <div class="menu-ar-qr glass">
+            <div class="qr-box">
+              <div class="qr-grid">
+                <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+                <div class="qr-cell on"></div><div class="qr-cell"></div><div class="qr-cell on"></div>
+                <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+              </div>
+            </div>
+            <span>Scan to see 3D model</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card animate-on-scroll" data-category="starters" style="transition-delay:0.1s">
+        <div class="menu-badge badge badge-gold">Chef's Pick</div>
+        <div class="menu-dish-visual">
+          <div class="dish-emoji">🦐</div>
+          <div class="menu-ar-overlay">
+            <div class="ar-scan-btn">📱 View in AR</div>
+          </div>
+          <div class="dish-bg-glow" style="background:rgba(255,179,71,0.25)"></div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-header-row">
+            <h3>Butter Garlic Prawns</h3>
+            <div class="menu-rating">4.9 ★</div>
+          </div>
+          <p class="menu-desc">Jumbo prawns sautéed in herbed garlic butter, finished with lemon zest and micro herbs.</p>
+          <div class="menu-footer">
+            <div class="menu-price">₹ 950</div>
+            <div class="menu-tags">
+              <span class="menu-tag">🔥 Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-ar-qr glass">
+            <div class="qr-box"><div class="qr-grid">
+              <div class="qr-cell on"></div><div class="qr-cell"></div><div class="qr-cell on"></div>
+              <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+              <div class="qr-cell on"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+            </div></div>
+            <span>Scan to see 3D model</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAINS -->
+      <div class="menu-card menu-card-featured animate-on-scroll" data-category="mains" style="transition-delay:0.2s">
+        <div class="menu-badge badge badge-gold">🏆 Hero Dish</div>
+        <div class="menu-dish-visual featured-visual">
+          <div class="dish-emoji featured-dish">🍔</div>
+          <div class="menu-ar-overlay">
+            <div class="ar-scan-btn">📱 View in AR</div>
+          </div>
+          <div class="dish-bg-glow" style="background:rgba(255,100,50,0.3)"></div>
+          <div class="featured-crown">★ MOST SCANNED</div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-header-row">
+            <h3>Signature AR Burger</h3>
+            <div class="menu-rating" style="color:var(--gold)">5.0 ★</div>
+          </div>
+          <p class="menu-desc">House-ground wagyu patty, truffle aioli, aged cheddar, brioche bun. Our most AR-viewed dish.</p>
+          <div class="menu-footer">
+            <div class="menu-price">₹ 1,200</div>
+            <div class="menu-tags">
+              <span class="menu-tag">🔥 #1 Ordered</span>
+              <span class="menu-tag">✦ AR Premium</span>
+            </div>
+          </div>
+          <div class="menu-ar-qr glass" style="border-color:rgba(255,179,71,0.4);background:rgba(255,179,71,0.05)">
+            <div class="qr-box"><div class="qr-grid">
+              <div class="qr-cell on"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+              <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell on"></div>
+              <div class="qr-cell on"></div><div class="qr-cell"></div><div class="qr-cell on"></div>
+            </div></div>
+            <span>Scan to see 3D model</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card animate-on-scroll" data-category="mains" style="transition-delay:0.3s">
+        <div class="menu-badge badge badge-neon">Main</div>
+        <div class="menu-dish-visual">
+          <div class="dish-emoji">🍕</div>
+          <div class="menu-ar-overlay"><div class="ar-scan-btn">📱 View in AR</div></div>
+          <div class="dish-bg-glow" style="background:rgba(255,60,0,0.2)"></div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-header-row">
+            <h3>Truffle Margherita</h3>
+            <div class="menu-rating">4.7 ★</div>
+          </div>
+          <p class="menu-desc">Wood-fired sourdough base, San Marzano tomato, buffalo mozzarella, black truffle shavings.</p>
+          <div class="menu-footer">
+            <div class="menu-price">₹ 890</div>
+            <div class="menu-tags"><span class="menu-tag">🌱 Veg</span></div>
+          </div>
+          <div class="menu-ar-qr glass"><div class="qr-box"><div class="qr-grid">
+            <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell on"></div>
+            <div class="qr-cell on"></div><div class="qr-cell"></div><div class="qr-cell"></div>
+            <div class="qr-cell on"></div><div class="qr-cell on"></div><div class="qr-cell on"></div>
+          </div></div><span>Scan to see 3D model</span></div>
+        </div>
+      </div>
+
+      <div class="menu-card animate-on-scroll" data-category="mains" style="transition-delay:0.15s">
+        <div class="menu-badge badge badge-neon">Main</div>
+        <div class="menu-dish-visual">
+          <div class="dish-emoji">🥩</div>
+          <div class="menu-ar-overlay"><div class="ar-scan-btn">📱 View in AR</div></div>
+          <div class="dish-bg-glow" style="background:rgba(180,60,30,0.25)"></div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-header-row">
+            <h3>Sous Vide Ribeye</h3>
+            <div class="menu-rating">4.9 ★</div>
+          </div>
+          <p class="menu-desc">250g ribeye, 72-hour sous vide, chimichurri, roasted bone marrow butter, seasonal vegetables.</p>
+          <div class="menu-footer">
+            <div class="menu-price">₹ 2,400</div>
+            <div class="menu-tags"><span class="menu-tag">👑 Premium</span></div>
+          </div>
+          <div class="menu-ar-qr glass"><div class="qr-box"><div class="qr-grid">
+            <div class="qr-cell on"></div><div class="qr-cell"></div><div class="qr-cell"></div>
+            <div class="qr-cell on"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+            <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell on"></div>
+          </div></div><span>Scan to see 3D model</span></div>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-card animate-on-scroll" data-category="desserts" style="transition-delay:0.1s">
+        <div class="menu-badge badge badge-neon">Dessert</div>
+        <div class="menu-dish-visual">
+          <div class="dish-emoji">🍰</div>
+          <div class="menu-ar-overlay"><div class="ar-scan-btn">📱 View in AR</div></div>
+          <div class="dish-bg-glow" style="background:rgba(255,150,200,0.2)"></div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-header-row">
+            <h3>Raspberry Pavlova</h3>
+            <div class="menu-rating">4.8 ★</div>
+          </div>
+          <p class="menu-desc">Crisp meringue, chantilly cream, fresh raspberries, passion fruit coulis, edible flowers.</p>
+          <div class="menu-footer">
+            <div class="menu-price">₹ 520</div>
+            <div class="menu-tags"><span class="menu-tag">🌱 Veg</span><span class="menu-tag">✨ Instagram</span></div>
+          </div>
+          <div class="menu-ar-qr glass"><div class="qr-box"><div class="qr-grid">
+            <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+            <div class="qr-cell on"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+            <div class="qr-cell"></div><div class="qr-cell"></div><div class="qr-cell on"></div>
+          </div></div><span>Scan to see 3D model</span></div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-card animate-on-scroll" data-category="drinks" style="transition-delay:0.2s">
+        <div class="menu-badge badge badge-neon">Drink</div>
+        <div class="menu-dish-visual">
+          <div class="dish-emoji">🍹</div>
+          <div class="menu-ar-overlay"><div class="ar-scan-btn">📱 View in AR</div></div>
+          <div class="dish-bg-glow" style="background:rgba(100,200,255,0.2)"></div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-header-row">
+            <h3>Violet Neon Martini</h3>
+            <div class="menu-rating">4.9 ★</div>
+          </div>
+          <p class="menu-desc">House-infused butterfly pea gin, elderflower tonic, lime, butterfly pea flowers. Glows under UV.</p>
+          <div class="menu-footer">
+            <div class="menu-price">₹ 680</div>
+            <div class="menu-tags"><span class="menu-tag">🌟 Signature</span></div>
+          </div>
+          <div class="menu-ar-qr glass"><div class="qr-box"><div class="qr-grid">
+            <div class="qr-cell on"></div><div class="qr-cell on"></div><div class="qr-cell on"></div>
+            <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+            <div class="qr-cell on"></div><div class="qr-cell"></div><div class="qr-cell on"></div>
+          </div></div><span>Scan to see 3D model</span></div>
+        </div>
+      </div>
+
+      <div class="menu-card animate-on-scroll" data-category="desserts" style="transition-delay:0.3s">
+        <div class="menu-badge badge badge-gold">Bestseller</div>
+        <div class="menu-dish-visual">
+          <div class="dish-emoji">🍮</div>
+          <div class="menu-ar-overlay"><div class="ar-scan-btn">📱 View in AR</div></div>
+          <div class="dish-bg-glow" style="background:rgba(255,200,100,0.25)"></div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-header-row">
+            <h3>Salted Caramel Crème Brûlée</h3>
+            <div class="menu-rating">5.0 ★</div>
+          </div>
+          <p class="menu-desc">Classic French custard, torched sugar crust, Himalayan pink salt, vanilla bean pods.</p>
+          <div class="menu-footer">
+            <div class="menu-price">₹ 440</div>
+            <div class="menu-tags"><span class="menu-tag">🌱 Veg</span></div>
+          </div>
+          <div class="menu-ar-qr glass"><div class="qr-box"><div class="qr-grid">
+            <div class="qr-cell on"></div><div class="qr-cell"></div><div class="qr-cell on"></div>
+            <div class="qr-cell on"></div><div class="qr-cell on"></div><div class="qr-cell on"></div>
+            <div class="qr-cell"></div><div class="qr-cell on"></div><div class="qr-cell"></div>
+          </div></div><span>Scan to see 3D model</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Empty state -->
+    <div class="menu-empty" id="menuEmpty" style="display:none">
+      <div style="font-size:3rem;margin-bottom:16px">🔍</div>
+      <h3>No dishes found</h3>
+      <p>Try a different search term or category.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem;margin-bottom:16px">
+          <div class="nav-logo-icon">✦</div>
+          Immverse <span style="color:var(--neon)">AuRa</span>
+        </div>
+        <p>Transforming how restaurant guests discover and experience food through Zero-App AR.</p>
+      </div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">AR Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Services</h4><ul>
+        <li><a href="#">3D Food Scanning</a></li>
+        <li><a href="#">AR Deployment</a></li>
+        <li><a href="#">Social Content</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul>
+        <li><a href="mailto:hello@immverse.in">hello@immverse.in</a></li>
+        <li><a href="tel:+919999999999">+91 99999 99999</a></li>
+        <li><a href="#">Delhi NCR, India</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Immverse AuRa. All rights reserved.</span>
+      <span>Built with ✦ for the future of dining</span>
+    </div>
+  </div>
+</footer>
+
+<div class="whatsapp-float">
+  <span class="whatsapp-label">Chat with us!</span>
+  <a href="https://wa.me/919999999999" target="_blank" class="whatsapp-btn">💬</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
